@@ -1,0 +1,7 @@
+{
+  "name": "ŞanlıGenç",
+  "description": "Şehrin gençleri için ulaşım, etkinlik, indirim ve ödül platformu.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
